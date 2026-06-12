@@ -32,6 +32,178 @@
         color: #1a2c3e;
         line-height: 1.4;
         min-height: 100vh;
+        transition:
+          background-color 0.3s ease,
+          color 0.3s ease;
+      }
+
+      /* Dark Theme Variables */
+      body.dark-theme {
+        background: #121826;
+        color: #e2e8f0;
+      }
+
+      body.dark-theme .app-header {
+        border-bottom-color: #2d3748;
+      }
+
+      body.dark-theme .profile-section {
+        background: #1e293b;
+        border-color: #334155;
+      }
+
+      body.dark-theme .profile-handle {
+        color: #94a3b8;
+      }
+
+      body.dark-theme .profile-fullname {
+        color: #cbd5e1;
+      }
+
+      body.dark-theme .edit-profile-btn:hover {
+        background: #334155;
+      }
+
+      body.dark-theme .column {
+        background: #1e293b;
+        border-color: #334155;
+      }
+
+      body.dark-theme .column[data-status="backlog"] {
+        background: rgba(139, 92, 246, 0.08);
+      }
+      body.dark-theme .column[data-status="progress"] {
+        background: rgba(249, 115, 22, 0.08);
+      }
+      body.dark-theme .column[data-status="done"] {
+        background: rgba(34, 197, 94, 0.08);
+      }
+
+      body.dark-theme .column-header {
+        background: rgba(30, 41, 59, 0.8);
+        border-bottom-color: #334155;
+      }
+
+      body.dark-theme .column-title {
+        color: #94a3b8;
+      }
+
+      body.dark-theme .task-count {
+        background: #334155;
+        color: #94a3b8;
+      }
+
+      body.dark-theme .task-card {
+        background: #0f172a;
+        border-color: #334155;
+      }
+
+      body.dark-theme .task-card:hover {
+        border-color: #475569;
+        background: #1e293b;
+      }
+
+      body.dark-theme .task-title {
+        color: #f1f5f9;
+      }
+
+      body.dark-theme .task-desc {
+        color: #94a3b8;
+      }
+
+      body.dark-theme .meta-badge {
+        background: #334155;
+        color: #94a3b8;
+      }
+
+      body.dark-theme .empty-column {
+        color: #64748b;
+      }
+
+      body.dark-theme .action-icon {
+        color: #64748b;
+      }
+
+      body.dark-theme .action-icon:hover {
+        background: #334155;
+      }
+
+      body.dark-theme .three-dot-btn {
+        color: #64748b;
+      }
+
+      body.dark-theme .three-dot-btn:hover {
+        background: #334155;
+        color: #94a3b8;
+      }
+
+      body.dark-theme .dropdown-menu {
+        background: #1e293b;
+        border-color: #334155;
+      }
+
+      body.dark-theme .dropdown-item {
+        color: #cbd5e1;
+      }
+
+      body.dark-theme .dropdown-item:hover {
+        background: #334155;
+      }
+
+      body.dark-theme .fab-button {
+        background: #2c7da0;
+      }
+
+      body.dark-theme .fab-button:hover {
+        background: #1c6d8f;
+      }
+
+      body.dark-theme .modal-container,
+      body.dark-theme .delete-modal-container {
+        background: #1e293b;
+      }
+
+      body.dark-theme .modal-header,
+      body.dark-theme .delete-modal-header {
+        border-bottom-color: #334155;
+      }
+
+      body.dark-theme .modal-header h3,
+      body.dark-theme .delete-modal-header h3 {
+        color: #e2e8f0;
+      }
+
+      body.dark-theme .close-modal-icon {
+        color: #94a3b8;
+      }
+
+      body.dark-theme .close-modal-icon:hover {
+        background: #334155;
+      }
+
+      body.dark-theme .input-field label {
+        color: #94a3b8;
+      }
+
+      body.dark-theme .input-field input,
+      body.dark-theme .input-field textarea {
+        background: #0f172a;
+        border-color: #334155;
+        color: #e2e8f0;
+      }
+
+      body.dark-theme .input-field input:focus,
+      body.dark-theme .input-field textarea:focus {
+        border-color: #2c7da0;
+      }
+
+      body.dark-theme .btn-secondary {
+        border-color: #475569;
+        color: #94a3b8;
+      }
+
+      body.dark-theme .btn-secondary:hover {
+        background: #334155;
       }
 
       .app-container {
@@ -61,6 +233,10 @@
         gap: 0.6rem;
       }
 
+      body.dark-theme .header-left h1 {
+        color: #2c7da0;
+      }
+
       .header-left h1 i {
         color: #2c7da0;
         font-size: 1.7rem;
@@ -70,6 +246,39 @@
         color: #5d7e97;
         font-size: 0.85rem;
         margin-top: 0.25rem;
+      }
+
+      body.dark-theme .header-left p {
+        color: #94a3b8;
+      }
+
+      /* Theme Toggle Button */
+      .theme-toggle-btn {
+        background: transparent;
+        border: 1px solid #e2eaf0;
+        padding: 0.4rem 0.8rem;
+        border-radius: 2rem;
+        font-size: 0.8rem;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        gap: 0.4rem;
+        transition: all 0.2s;
+        color: #557c99;
+      }
+
+      .theme-toggle-btn:hover {
+        background: #eef2f6;
+        transform: scale(0.98);
+      }
+
+      body.dark-theme .theme-toggle-btn {
+        border-color: #475569;
+        color: #94a3b8;
+      }
+
+      body.dark-theme .theme-toggle-btn:hover {
+        background: #334155;
       }
 
       /* Profile Section */
@@ -584,19 +793,25 @@
           <h1><i class="fas fa-brain"></i> SecondBrain</h1>
           <p>Drag & drop tasks • backlog → in progress → done</p>
         </div>
-        <div class="profile-section">
-          <div class="profile-info">
-            <div class="handle-wrapper">
-              <span class="profile-handle" id="profileHandle">@user1</span>
-              <button class="edit-profile-btn" id="editProfileBtn">
-                <i class="fas fa-pen"></i>
-              </button>
+        <div style="display: flex; gap: 0.5rem; align-items: center">
+          <button class="theme-toggle-btn" id="themeToggleBtn">
+            <i class="fas fa-moon"></i>
+            <span>Dark</span>
+          </button>
+          <div class="profile-section">
+            <div class="profile-info">
+              <div class="handle-wrapper">
+                <span class="profile-handle" id="profileHandle">@user1</span>
+                <button class="edit-profile-btn" id="editProfileBtn">
+                  <i class="fas fa-pen"></i>
+                </button>
+              </div>
+              <div class="profile-fullname" id="profileFullname">
+                your-username
+              </div>
             </div>
-            <div class="profile-fullname" id="profileFullname">
-              your-username
-            </div>
+            <div class="profile-avatar" id="profileAvatar">U</div>
           </div>
-          <div class="profile-avatar" id="profileAvatar">U</div>
         </div>
       </div>
 
@@ -787,6 +1002,41 @@
     </div>
 
     <script>
+      // ---------- THEME SWITCHING ----------
+      function initTheme() {
+        const savedTheme = localStorage.getItem("secondbrain_theme");
+        if (savedTheme === "dark") {
+          document.body.classList.add("dark-theme");
+          const themeBtn = document.getElementById("themeToggleBtn");
+          if (themeBtn) {
+            themeBtn.innerHTML = '<i class="fas fa-sun"></i><span>Light</span>';
+          }
+        } else {
+          document.body.classList.remove("dark-theme");
+          const themeBtn = document.getElementById("themeToggleBtn");
+          if (themeBtn) {
+            themeBtn.innerHTML = '<i class="fas fa-moon"></i><span>Dark</span>';
+          }
+        }
+      }
+
+      function toggleTheme() {
+        const themeBtn = document.getElementById("themeToggleBtn");
+        if (document.body.classList.contains("dark-theme")) {
+          document.body.classList.remove("dark-theme");
+          localStorage.setItem("secondbrain_theme", "light");
+          if (themeBtn) {
+            themeBtn.innerHTML = '<i class="fas fa-moon"></i><span>Dark</span>';
+          }
+        } else {
+          document.body.classList.add("dark-theme");
+          localStorage.setItem("secondbrain_theme", "dark");
+          if (themeBtn) {
+            themeBtn.innerHTML = '<i class="fas fa-sun"></i><span>Light</span>';
+          }
+        }
+      }
+
       // ---------- PROFILE DATA ----------
       let userProfile = { fullName: "your-username", handle: "@user1" };
 
@@ -1272,9 +1522,14 @@
       }
 
       function init() {
+        initTheme();
         loadProfileFromStorage();
         loadTasksFromStorage();
         renderBoard();
+
+        document
+          .getElementById("themeToggleBtn")
+          .addEventListener("click", toggleTheme);
 
         document
           .getElementById("openCreateModalBtn")
